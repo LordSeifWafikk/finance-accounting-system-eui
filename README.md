@@ -1,6 +1,6 @@
 # Finance & Accounting System (F&AS) - EUI University
 
-A comprehensive full-stack web application for managing student finances, course enrollments, payments, and financial reporting at Egyptian University for Informatics (EUI).
+A comprehensive full-stack web application for managing student finances, course enrollments, payments, and financial reporting at Egypt University for Informatics (EUI).
 
 ## 📋 Project Overview
 
